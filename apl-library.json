@@ -1,0 +1,20 @@
+{
+  "name": "recommenders",
+  "package": "recommenders",
+  "version": "1.0.0",
+  "title": "مكتبة recommenders للغة APL",
+  "description": "مكتبة recommenders للغة APL. كلمات عربية للغة APL تلف حزمة recommenders.",
+  "entry": "recommenders_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "recommenders"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "recommenders"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-recommenders"
+}
