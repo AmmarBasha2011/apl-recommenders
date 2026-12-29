@@ -1,3 +1,5 @@
+Last updated: 2026-12-25
+
 # مكتبة recommenders للغة APL
 
 مكتبة recommenders للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `recommenders`.
